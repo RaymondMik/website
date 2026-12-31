@@ -5,7 +5,7 @@ pubDate: 2026-12-31
 tags: [ai, ai-engineering, software-factories]
 ---
 
-This is how we're going to work in 2027, and I believe many of us already started working like this in 2026. It's called the AI-native SDLC, and it starts from one uncomfortable fact: AI can write more code than we can actually review.
+This is how we're going to work in 2027, and I believe many of us started working like this in 2026 already. It's called the AI-native SDLC, and it starts from one uncomfortable fact: AI can write more code than we can actually review.
 
 ## Why the old lifecycle is struggling
 
@@ -33,7 +33,7 @@ For the export, an agent can gather every ticket that mentions it and show you w
 
 You drive this one. You work out the approach and the risks with the agent's help: it explores the codebase, compares options and points out what you may have missed. But you make the call, before any code exists.
 
-Our export touches customer data, so the important questions come early. Who is allowed to download the file? Which fields should stay out of it? What happens with a very large account? Changing your mind here means editing a paragraph. Changing it later means reworking code that someone has already reviewed. This is where your attention is worth the most.
+Our export touches customer data, so the important questions come early. Who is allowed to download the file? Which fields should stay out of it? What happens with a very large account? The outcome of this stage is a `plan.md` file for each task: the approach, the risks and the decisions, written down where both people and agents can read them. Changing your mind here means editing a paragraph in that file. Changing it later means reworking code that someone has already reviewed. This is where your attention is worth the most.
 
 ### Building and testing
 
@@ -51,17 +51,11 @@ A human merges the PR, never the agent.
 
 ### Release and operations
 
-Agents help watch the logs and investigate problems. People decide what happens next: continue, fix or roll back.
-
-### Learning
-
-Every bug that escapes becomes a new test or a new rule. If an export ever includes a field it shouldn't, you fix it, and then you add a check that catches it next time. So the system improves, not just the code.
+Agents help watch the logs and investigate problems. People decide what happens next: continue, fix or roll back. Every bug that escapes becomes a new test or a new rule. If an export ever includes a field it shouldn't, you fix it, and then you add a check that catches it next time. So the system improves, not just the code.
 
 ## What it means for you
 
-Your value is no longer how fast you type. It's how clearly you define the problem, how well you judge the result, and whether you still understand what you ship.
-
-That last one takes effort. When an agent writes most of the code, it's easy to lose touch with your own system, and you usually find out during an incident. Reading the risky parts properly is also how you stay able to fix them.
+Your value is no longer how fast you type. It's how clearly you define the problem, how well you judge the result, and whether you still understand what you ship. That last one takes effort. When an agent writes most of the code, it's easy to lose touch with your own system, and you usually find out during an incident. Reading the risky parts properly is also how you stay able to fix them.
 
 ## Where to start
 
