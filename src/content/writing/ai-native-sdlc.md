@@ -63,6 +63,4 @@ You don't need to redesign everything at once. Pick one small, real change and a
 
 ## Control, not just speed
 
-The teams that do well with AI won't be the ones generating the most code. They'll be the ones who can trust what they generate.
-
-So this is the AI-native SDLC: a workflow designed not just to help you code faster, but to keep you in control of the code AI generates.
+So this is the AI-native SDLC: a workflow designed not just to help you code faster, but to keep you in control of the code AI generates. Because the teams that do well with AI won't be the ones generating the most code. They'll be the ones who can trust and own what AI builds for them.
